@@ -1,0 +1,7 @@
+Dec 08 08:10:12 kali sshd[1010]: Failed password for marvel from 192.0.2.25 port 45001 ssh2
+Dec 08 08:10:18 kali sshd[1011]: Failed password for marvel from 192.0.2.25 port 45002 ssh2
+Dec 08 08:10:25 kali sshd[1012]: Failed password for marvel from 192.0.2.25 port 45003 ssh2
+Dec 08 08:10:32 kali sshd[1013]: Failed password for marvel from 192.0.2.25 port 45004 ssh2
+Dec 08 08:12:05 kali sshd[1014]: Accepted password for marvel from 192.0.2.25 port 45005 ssh2
+Dec 08 08:15:20 kali sudo: marvel : TTY=pts/0 ; PWD=/home/marvel ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Dec 08 08:20:10 kali sshd[1015]: Accepted password for admin from 192.0.2.50 port 45006 ssh2
