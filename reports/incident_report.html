@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mini-SOC Incident Report</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background: #f4f6f9;
+    color: #222;
+}
+h1, h2 {
+    color: #17365d;
+}
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+.incident {
+    background: white;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-left: 6px solid #999;
+    border-radius: 5px;
+}
+.HIGH {
+    color: red;
+    font-weight: bold;
+}
+.MEDIUM {
+    color: #e67e00;
+    font-weight: bold;
+}
+.LOW {
+    color: green;
+    font-weight: bold;
+}
+.timeline {
+    background: white;
+    padding: 15px;
+    overflow-wrap: anywhere;
+}
+</style>
+</head>
+<body>
+
+<h1>MINI-SOC SECURITY INCIDENT REPORT</h1>
+
+<div class="card">
+<h2>Incident Summary</h2>
+<p>Total failed logins: 4</p><p>Total successful logins: 3</p><p>Privileged activities: 1</p><p>Total incidents detected: 5</p></div><h2>Detected Incidents</h2>
+<div class="incident">
+<h3>Incident 1: Repeated Failed Login Attempts</h3>
+<p>Severity: <span class="MEDIUM">MEDIUM</span></p>
+<p>Details: 4 failed attempts for marvel from 192.0.2.25</p>
+</div>
+
+<div class="incident">
+<h3>Incident 2: Successful Login After Repeated Failures</h3>
+<p>Severity: <span class="HIGH">HIGH</span></p>
+<p>Details: marvel successfully logged in from 192.0.2.25 after repeated failures</p>
+</div>
+
+<div class="incident">
+<h3>Incident 3: Privileged Command Activity</h3>
+<p>Severity: <span class="MEDIUM">MEDIUM</span></p>
+<p>Details: Dec 08 08:15:20 kali sudo: marvel : TTY=pts/0 ; PWD=/home/marvel ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow</p>
+</div>
+
+<div class="incident">
+<h3>Incident 4: Normal Successful Login</h3>
+<p>Severity: <span class="LOW">LOW</span></p>
+<p>Details: admin successfully logged in from 192.0.2.50 without preceding failed attempts</p>
+</div>
+
+<div class="incident">
+<h3>Incident 5: Normal Successful Login</h3>
+<p>Severity: <span class="LOW">LOW</span></p>
+<p>Details: guest successfully logged in from 192.0.2.75 without preceding failed attempts</p>
+</div>
+<h2>Event Timeline</h2><div class='timeline'><p>Dec 08 08:10:12 kali sshd[1010]: Failed password for marvel from 192.0.2.25 port 45001 ssh2</p><p>Dec 08 08:10:18 kali sshd[1011]: Failed password for marvel from 192.0.2.25 port 45002 ssh2</p><p>Dec 08 08:10:25 kali sshd[1012]: Failed password for marvel from 192.0.2.25 port 45003 ssh2</p><p>Dec 08 08:10:32 kali sshd[1013]: Failed password for marvel from 192.0.2.25 port 45004 ssh2</p><p>Dec 08 08:12:05 kali sshd[1014]: Accepted password for marvel from 192.0.2.25 port 45005 ssh2</p><p>Dec 08 08:15:20 kali sudo: marvel : TTY=pts/0 ; PWD=/home/marvel ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow</p><p>Dec 08 08:20:10 kali sshd[1015]: Accepted password for admin from 192.0.2.50 port 45006 ssh2</p><p>Dec 08 08:25:30 kali sshd[1016]: Accepted password for guest from 192.0.2.75 port 45007 ssh2</p></div>
+<h2>Recommendations</h2>
+<div class="card">
+<ul>
+<li>Investigate repeated failed login attempts.</li>
+<li>Verify successful logins following repeated failures.</li>
+<li>Review privileged commands for authorization.</li>
+<li>Strengthen passwords and enable multi-factor authentication.</li>
+</ul>
+</div>
+
+<h2>Limitations</h2>
+<div class="card">
+<p>This tool analyses supplied sample logs only.
+Severity levels are rule-based and require human investigation.
+Alerts do not prove that a system has been compromised.</p>
+</div>
+
+</body>
+</html>

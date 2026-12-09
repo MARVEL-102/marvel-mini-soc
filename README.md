@@ -64,7 +64,17 @@ Identifies recorded privileged command activity in the authentication logs.
 Severity: MEDIUM.
 
 These severity levels are rule-based investigation priorities and do not confirm that a system has been compromised.
+### Alert Severity Classification
 
+The Mini-SOC classifies detected security events into three severity levels:
+
+- 🔴 HIGH: Serious security concerns requiring urgent investigation.
+- 🟠 MEDIUM: Suspicious activities requiring attention.
+- 🟢 LOW: Events with no suspicious pattern identified by the current detection rules.
+
+Severity levels are displayed using colours in the Kali terminal and HTML incident report.
+
+Note: Severity classifications are rule-based and do not independently confirm whether an account or system has been compromised.
 ## 6. Installation and Execution
 
 ### Step 1: Clone the repository

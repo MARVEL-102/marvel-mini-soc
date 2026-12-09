@@ -73,6 +73,17 @@ The generated report contains:
 - Security recommendations.
 - Project limitations.
 
+## Alert Severity Classification
+
+The Mini-SOC uses three severity levels:
+
+- HIGH (Red): Successful login after repeated failed login attempts.
+- MEDIUM (Orange): Repeated failed login attempts and privileged command activity.
+- LOW (Green): Successful login without recorded failed attempts from the same username and IP.
+
+The severity colours are displayed in the Kali terminal and HTML incident report.
+
+These classifications are rule-based and should be treated as alerts requiring appropriate human investigation.
 ## 5. Expected Results
 
 Using the supplied training log, the expected results are:
